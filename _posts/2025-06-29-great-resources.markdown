@@ -13,7 +13,6 @@ image:
 
 <blockquote class="prompt-info">On this page you will find Great Resources on Software Testing and Quality Engineering I recommend. Do you know a great resource that should be here? Let me know via LinkedIn or e-mail. Contacts are at the bottom of the left sidebar.</blockquote>
     
-Last update 26 Mei 2026
 
 ### Testing & What is Testing
 
@@ -731,6 +730,7 @@ Note: list below is copied from [Elizabeth Zagroba's website](https://elizabethz
     by Katrina Clokie
 -   [Hitting the mark with test reporting](https://richrtesting.com/2016/11/11/the-reporting-target/){:target="_blank"} by Richard
     Robinson
+- [Reporting examples: The Student Work of Cristina Sipos](https://www.satisfice.com/rst-artifacts-the-student-work-of-cristina-sipos){:target="_blank"}
 
 What to learn more about storytelling? Have a look [here](/Storytelling/){:target="_blank"}
 
