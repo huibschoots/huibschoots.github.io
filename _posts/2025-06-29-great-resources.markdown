@@ -728,7 +728,7 @@ Note: list below is copied from [Elizabeth Zagroba's website](https://elizabethz
 -   [Surveying the Terrain](https://www.quality-intelligence.com/articles/Surveying_the_Terrain.pdf){:target="_blank"} by Fiona Charles
 -   [Use your stand up to make testing visible](https://katrinatester.blogspot.nl/2016/03/use-your-stand-up-to-make-testing.html){:target="_blank"}
     by Katrina Clokie
--   [Hitting the mark with test reporting](https://richrtesting.com/2016/11/11/the-reporting-target/){:target="_blank"} by Richard
+-   [Hitting the mark with test reporting](https://richrtesting.wordpress.com/2016/11/11/hitting-the-mark-with-test-reporting/){:target="_blank"} by Richard
     Robinson
 - [Reporting examples: The Student Work of Cristina Sipos](https://www.satisfice.com/rst-artifacts-the-student-work-of-cristina-sipos){:target="_blank"}
 
