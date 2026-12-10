@@ -1,7 +1,7 @@
 ---
 title: How Much Testing Is Enough?  
 description: Let Risk Guide Your testing
-date: 2026-03-28 18:00:00 +0100
+date: 2026-12-10 18:00:00 +0100
 categories: [Risk]
 tags: risk thinking skills depth broad # TAG names should always be lowercase
 image:
