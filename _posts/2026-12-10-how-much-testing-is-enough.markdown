@@ -89,10 +89,10 @@ However, if uploaded pictures could expose private information or compromise the
 
 | | Breadth | Depth |
 |-------|---------|-------|
-|Main question | What variety of bugs might we detect? | How can we maximize our chances of finding elusive bugs that matter? |
+|Main question | What variety of bugs might <br>we detect? | How can we maximize our chances<br> of finding elusive bugs that matter? |
 |Focus | Diversity of detectable problems | Thoroughness of investigation |
 |Example | End-to-end testing |Extensive variations of a calculation |
-|Possible limitation | May miss subtle problems requiring focused investigation |May miss entirely different kinds of problems|
+|Possible limitation | May miss subtle problems <br>requiring focused investigation |May miss entirely different kinds<br> of problems|
 
 ## How Do We Decide When to Stop?
 Testing cannot prove the absence of problems. Nor does executing every planned test mean that testing is sufficient.
