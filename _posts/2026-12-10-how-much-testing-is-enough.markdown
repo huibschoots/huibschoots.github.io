@@ -87,7 +87,7 @@ Suppose users can change their profile picture on an internal application.
 If a failure merely means that a picture does not update, a few focused tests might be sufficient.
 However, if uploaded pictures could expose private information or compromise the system, security-related testing becomes much more important. The functionality is the same. The risks change what deserves our attention.
 
-|-------| Breadth | Depth |
+| | Breadth | Depth |
 |-------|---------|-------|
 |Main question | What variety of bugs might we detect? | How can we maximize our chances of finding elusive bugs that matter? |
 |Focus | Diversity of detectable problems | Thoroughness of investigation |
