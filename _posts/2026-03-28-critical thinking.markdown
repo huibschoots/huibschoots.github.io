@@ -3,7 +3,7 @@ title: Critical Thinking
 description: Thinking critical about critical thinking!
 date: 2026-03-28 18:00:00 +0100
 categories: [Skills]
-tags: Thinking Skills Criticalthinking AI # TAG names should always be lowercase
+tags: thinking skills criticalthinking AI # TAG names should always be lowercase
 image:
     path: /assets/img/thinker2.png
 ---
