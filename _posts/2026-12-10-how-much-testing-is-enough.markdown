@@ -118,8 +118,6 @@ And remember: risks change as we learn. Good testing is not about maximizing cov
 ## More info: 
 - [How Much is Enough? Testing as Storytelling](https://www.satisfice.com/blog/archives/6203){:target="_blank"}
 - [When Do We Stop a Test?](https://developsense.com/blog/2009/09/when-do-we-stop-test){:target="_blank"}
-	
-
 
 
 
