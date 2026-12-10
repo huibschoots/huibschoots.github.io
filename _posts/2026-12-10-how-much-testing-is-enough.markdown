@@ -108,6 +108,8 @@ Sometimes another hour of testing is extremely valuable. Sometimes it is better 
 
 The tester's responsibility is to communicate findings, remaining uncertainties, and relevant risks. Stakeholders responsible for the product can then make informed decisions about accepting those risks.
 
+Deciding if you have tested enough is a social activity. Talk to your PO and team about this. Debrief the testing done and access the remaining risks together.
+
 ## The Bottom Line
 Risk-based testing is not about assigning a risk level and mechanically selecting a predefined number of test cases. It is about making deliberate choices. Test broadly enough to investigate the risks that matter, and deeply enough to provide useful information about them. Where the risks are significant, investigate more thoroughly. Where they are limited, lighter testing may be justified.
 
