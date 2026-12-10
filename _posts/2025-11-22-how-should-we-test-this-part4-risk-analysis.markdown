@@ -189,6 +189,8 @@ Here are some suggestions to do risk analysis:
 -   How do you test this while you are building it?
 -   What are you most worried about? What do you think we need to test?
 
+Source: [James Bach on Risk-Based Testing. How to conduct heuristic risk analysis](https://www.satisfice.com/download/heuristic-risk-based-software-testing){:target="_blank"} 
+
 Tip: whenever you do a risk analysis, use a visual model to guide and enrich your discussion about the product.
 
 ## The four-part risk story
