@@ -67,10 +67,10 @@ Imagine a webshop where administrators can change product prices. Depending on t
 
 |Risk Level	| Example Testing Approach |
 |------|------------|
-|Critical | Investigate pricing rules, boundaries, rounding, concurrent changes, integrations, failure handling, and data consistency. Test deeply across relevant conditions.|
-|High | Cover important business rules, boundaries, invalid inputs, and key integrations. Investigate the most concerning failure scenarios.|
-|Medium | Cover normal workflows, selected invalid inputs, and important boundaries. Perform focused exploratory testing.|
-|Low |Perform a basic functional check and investigate further only when there is a reason to do so.|
+|Critical | Investigate pricing rules, boundaries, rounding, concurrent changes, integrations,<br>failure handling, and data consistency. Test deeply across relevant conditions.|
+|High | Cover important business rules, boundaries, invalid inputs, and key integrations.<br> Investigate the most concerning failure scenarios.|
+|Medium | Cover normal workflows, selected invalid inputs, and important boundaries.<br> Perform focused exploratory testing.|
+|Low |Perform a basic functional check and investigate further only when there is a<br>reason to do so.|
 
 This table is an illustration. A risk classification alone does not tell us which tests to perform.
 
