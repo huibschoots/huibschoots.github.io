@@ -1,11 +1,11 @@
 ---
-title: How Much Testing Is Enough?  Let Risk Guide Your testing
-description: Thinking critical about critical thinking!
+title: How Much Testing Is Enough?  
+description: Let Risk Guide Your testing
 date: 2026-03-28 18:00:00 +0100
 categories: [Risk]
 tags: risk thinking skills depth broad # TAG names should always be lowercase
 image:
-    path: /assets/img/thinker2.png
+    path: /assets/img/enough.png
 ---
 
 One of the most difficult questions in software testing is: How much testing should we do?
