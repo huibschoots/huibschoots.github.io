@@ -166,6 +166,17 @@ Note: list below is copied from [Elizabeth Zagroba's website](https://elizabethz
 
 ---
 
+### Testing & AI
+
+-   [The Great Liberation: Software Testing in the Age of AI (video)](https://m.youtube.com/watch?v=R-Xt0WTLYj8&pp=iggCQAE%3D){:target="_blank"} by Keith Klain
+-   [AI and Rapid Software Testing](https://developsense.com/blog/2025/07/ai-and-rapid-software-testing){:target="_blank"} by Michael Bolton
+-   [Back to the basics: Rethinking how we use AI in testing](https://www.ministryoftesting.com/insights/back-to-the-basics-rethinking-how-we-use-ai-in-testing){:target="_blank"} by Konstantinos Konstantakopoulos
+-   [Thinking, Fast and No](https://qualityremarks.com/thinking-fast-and-no/){:target="_blank"} by Keith Klain
+-   [Testing Shapes Reality](https://qualityremarks.com/testing-shapes-reality/){:target="_blank"} by Keith Klain
+-   [Testing at the Speed of Stupid](https://qualityremarks.com/testing-at-the-speed-of-stupid/){:target="_blank"} by Keith Klain
+
+---
+
 
 ### Hiring (testers)
 
@@ -1208,6 +1219,16 @@ testing. [Here](https://www.satisfice.com/download/how-rst-is-different-from-fac
 
 # Automation
 - Paul Holland and I did a keynote called “[automation addiction](https://youtu.be/ZcwxzvGWFc0){:target="_blank"}”. Where we talk about what bad practices we see in automation in testing and how to improve. 
+
+# Testing & AI
+
+-   [The Great Liberation: Software Testing in the Age of AI (video)](https://m.youtube.com/watch?v=R-Xt0WTLYj8&pp=iggCQAE%3D){:target="_blank"} by Keith Klain
+-   [AI and Rapid Software Testing](https://developsense.com/blog/2025/07/ai-and-rapid-software-testing){:target="_blank"} by Michael Bolton
+-   [Back to the basics: Rethinking how we use AI in testing](https://www.ministryoftesting.com/insights/back-to-the-basics-rethinking-how-we-use-ai-in-testing){:target="_blank"} by Konstantinos Konstantakopoulos
+-   [Thinking, Fast and No](https://qualityremarks.com/thinking-fast-and-no/){:target="_blank"} by Keith Klain
+-   [Testing Shapes Reality](https://qualityremarks.com/testing-shapes-reality/){:target="_blank"} by Keith Klain
+-   [Testing at the Speed of Stupid](https://qualityremarks.com/testing-at-the-speed-of-stupid/){:target="_blank"} by Keith Klain
+
 
 # Testing Story
 - Three blogs by Michael Bolton on the testing story: [How is the testing going?](https://developsense.com/blog/2018/02/how-is-the-testing-going){:target="_blank"}, [Braiding The Stories](https://www.developsense.com/blog/2012/02/braiding-the-stories/){:target="_blank"}, [Delivering the News](https://www.developsense.com/blog/2012/02/delivering-the-news-test-reporting-part-3/){:target="_blank"}<br>
