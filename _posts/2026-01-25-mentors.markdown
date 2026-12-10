@@ -3,7 +3,7 @@ title: The people who lift you - Why mentors matter more than we admit
 description: A blogpost about mentors, with a list of my mentors.
 date: 2026-01-25 18:16:00 +0100
 categories: [Mentors]
-tags: Support Learning Mentors Coaching Growth # TAG names should always be lowercase
+tags: support learning mentors coaching growth # TAG names should always be lowercase
 image:
     path: /assets/img/mentors.png
 ---
