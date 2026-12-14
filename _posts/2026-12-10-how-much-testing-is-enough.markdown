@@ -17,11 +17,11 @@ In Rapid Software Testing (RST), testing is an investigation. We test to discove
 ## Start with Risk, Not Test Cases
 Before deciding what to test, we need to understand what could go wrong.
 Consider questions such as:
-•	What could fail?
-•	What would the consequences be?
-•	How likely is the problem to occur?
-•	Who would be affected?
-•	What do we already know, and what are we uncertain about?
+- What could fail?
+- What would the consequences be?
+- How likely is the problem to occur?
+- Who would be affected?
+- What do we already know, and what are we uncertain about?
 
 These questions help us identify and assess product risks. Risk analysis is not a one-time activity. As we learn more about the product, our understanding of the risks changes, and our testing strategy should change accordingly. RST emphasizes risk assessment rather than pretending that risks can always be measured precisely. See my earlier blog [“How should we test this? Part 4 - Risk Analysis”](/posts/how-should-we-test-this-part4-risk-analysis){:target="_blank"}
 
@@ -29,10 +29,9 @@ These questions help us identify and assess product risks. Risk analysis is not 
 Test coverage is about how thoroughly we have examined a product with respect to a model of that product. Coverage has two important dimensions: breadth and depth. Both should be guided by our understanding of product risks.
 
 ### Breadth: What do we investigate?
-
 Breadth concerns the scope of our testing. Which aspects of the product do we choose to examine? These might include functionality, business rules, data, interfaces, platforms, configurations, user workflows, and interactions with other systems.
-The broader our testing, the more aspects of the product we investigate. However, examining many aspects does not necessarily mean we have investigated them thoroughly.
-Broad testing is capable of revealing many different kinds of problems. For example, an experienced tester exploring an entire purchasing process might notice:
+
+The broader our testing, the more aspects of the product we investigate. However, examining many aspects does not necessarily mean we have investigated them thoroughly. Broad testing is capable of revealing many different kinds of problems. For example, an experienced tester exploring an entire purchasing process might notice:
 - Incorrect prices
 - Confusing information
 - Inconsistent behavior
