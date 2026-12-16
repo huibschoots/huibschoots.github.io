@@ -47,7 +47,8 @@ A tester should be able to explain what they investigated, how they investigated
 If you find yourself demanding screenshots to prove that testing happened, stop for a moment. Ask yourself why. Do you need evidence to support a specific claim? Do you need information to make a decision? Do you need to understand what happened during an investigation? Or do you simply want reassurance that someone did their job? Because if it's the last one, screenshots won't solve your problem. You have a trust problem! And trust isn't built by requiring intelligent professionals to continuously document that they're doing what they were hired to do.
 
 Trust is built through competence, transparency, meaningful reporting, and conversations about the work. Hold testers accountable for the quality of their investigations and the information they provide. Challenge their reasoning. Discuss their coverage. Question their assumptions. Explore the risks they identified and the risks they might have missed.
-Less ass covering.More product coverage! And for f*ck sake, start trusting your testers.
+
+Less ass covering. More product coverage! And for f*ck sake, start trusting your testers.
 
 Another major pet peeve of mine is being asked to explain why I didn’t find a particular bug. Here’s some inspiration from Michael Bolton:
 - [Why didn't we catch this in QA?](https://developsense.com/blog/2020/08/why-didnt-we-catch-this-in-qa){:target="_blank"}
