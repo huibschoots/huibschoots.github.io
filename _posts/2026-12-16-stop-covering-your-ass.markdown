@@ -49,7 +49,7 @@ If you find yourself demanding screenshots to prove that testing happened, stop 
 Trust is built through competence, transparency, meaningful reporting, and conversations about the work. Hold testers accountable for the quality of their investigations and the information they provide. Challenge their reasoning. Discuss their coverage. Question their assumptions. Explore the risks they identified and the risks they might have missed.
 Less ass covering.More product coverage! And for f*ck sake, start trusting your testers.
 
-Another big allergy is having to explain why I did not find that bug. Here is some inspiration by Michael Bolton:
+Another major pet peeve of mine is being asked to explain why I didn’t find a particular bug. Here’s some inspiration from Michael Bolton:
 - [Why didn't we catch this in QA?](https://developsense.com/blog/2020/08/why-didnt-we-catch-this-in-qa){:target="_blank"}
 - [When management asks why didn't you find that bug](https://developsense.com/blog/2022/12/when-management-asks-why-didnt-you-find-that-bug){:target="_blank"}
 
