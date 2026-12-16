@@ -2,7 +2,7 @@
 title: Stay Hungry. Stay Foolish.
 date: 2015-07-19 00:00:00 +0100
 categories: [Tattoo]
-tags: Tattoo # TAG names should always be lowercase
+tags: tattoo # TAG names should always be lowercase
 image:
     path: /assets/img/stayhungry.png
 ---
