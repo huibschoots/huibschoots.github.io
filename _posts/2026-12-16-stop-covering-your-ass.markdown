@@ -55,18 +55,4 @@ Another major pet peeve of mine is being asked to explain why I didn’t find a 
 - [When management asks why didn't you find that bug](https://developsense.com/blog/2022/12/when-management-asks-why-didnt-you-find-that-bug){:target="_blank"}
 
 
-<script src="https://giscus.app/client.js"
-        data-repo="huibschoots/huibschoots.github.io"
-        data-repo-id="R_kgDOQSZ_8w"
-        data-category="General"
-        data-category-id="DIC_kwDOQSZ_884C2OCH"
-        data-mapping="pathname"
-        data-strict="1"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="bottom"
-        data-theme="preferred_color_scheme"
-        data-lang="en"
-        crossorigin="anonymous"
-        async>
-</script>
+There is an interesting discussion on this blog on [linkedin](https://www.linkedin.com/feed/update/urn:li:activity:7538958696240988161/){:target="_blank"}
