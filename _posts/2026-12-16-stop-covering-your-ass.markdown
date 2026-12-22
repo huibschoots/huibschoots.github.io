@@ -55,4 +55,4 @@ Another major pet peeve of mine is being asked to explain why I didn’t find a 
 - [When management asks why didn't you find that bug](https://developsense.com/blog/2022/12/when-management-asks-why-didnt-you-find-that-bug){:target="_blank"}
 
 
-There is an interesting discussion on this blog on [linkedin](https://www.linkedin.com/feed/update/urn:li:activity:7538958696240988161/){:target="_blank"}
+This blog post has sparked an interesting discussion on [linkedin](https://www.linkedin.com/feed/update/urn:li:activity:7538958696240988161/){:target="_blank"}
